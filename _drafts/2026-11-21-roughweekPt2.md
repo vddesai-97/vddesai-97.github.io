@@ -13,7 +13,7 @@ When you've been on the road for <a href="/colombia/stinkbugYear2/">more than a 
 
 Ready for some new scenery, we had a long drive planned to leave <a href="/colombia/EjeCafetero/">the coffee region in the central Andes</a> and descend into the valley containing the Tatacoa Desert. We made it less than an hour before I lost control of steering and had to pull over to the side of the road. A Google search and quick check inside the engine confirmed we wouldn't be going anywhere anytime fast thanks to a completely shredded serpentine belt...
 
-Where a helpful (and opportunistic) restaurantuer whose roadside place we parked in front of quickly came over to offer us refreshments and see if he could offer his aid. Enzo and his wife were incredibly kind to us, as he organized a local mechanic to come take a look at our car while he ran into town to get a replacement belt while she kept us fed, watered, and cool in the shade of their tables. Within a few hours, we were back on the road. Having missed our day to put some miles down, we returned to Armenia for one more night, disappointed at our setback but grateful that our car was still running and lucky to have one more morning to spend with our friend Carlos.
+Where a helpful (and opportunistic) restaurantuer whose roadside place we parked in front of quickly came over to offer us refreshments and see if he could offer his aid. Enzo and his wife were incredibly kind to us, as he organized a local mechanic to come take a look at our car while he ran into town to get a replacement belt while XXXshe kept us fed, watered, and coolXXX**we ordered a tipico panela con queso and some coke and cooled*** in the shade of their tables. Within a few hours, we were back on the road. Having missed our day to put some miles down, we returned to Armenia for one more night, disappointed at our setback but grateful that our car was still running and lucky to have one more morning to spend with our friend Carlos.
 
 \comment{worth mentioning our icky feeling at the end. I don't really need to elaborate too much, but maybe it would fit the flow of the story}
 
@@ -23,7 +23,7 @@ The next day, we were indeed able to leave Armenia and, after a stop at a small 
 
 \addpics?{did we get any of the cops?}
 
-And it was the cops again (although a different set this time). They were again friendly to us and sympathetic that we were awoken again but, to prevent further disruption, insisted we follow them to a quieter parking lot. And so, days after our first time breaking down on the road, we can now also claim to have driven for the first time with someone still in bed. 
+And it was the cops again (although a different set this time). They were again friendly to us and sympathetic XXXthat we were awoken againXXX but, to prevent further disruption, insisted we follow them to a quieter parking lot. And so, days after our first time breaking down on the road, we can now also claim to have driven for the first time with someone still in bed. 
 
 The parking lot the police recommended was indeed much quieter and the rest of the night passed without incident. Tired but determined to keep going, we finally made it to Tatacoa the following day and were rewarded for our determination with <a href="/colombia/tatacoa/">some truly spectacular views</a>. Butttt, while we wanted nothing more than to enjoy the landscape and hide from the midday heat, we had another problem: our house batteries were nearly dead...
 
