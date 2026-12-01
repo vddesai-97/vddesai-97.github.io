@@ -5,7 +5,7 @@ author: Clark Hickman
 location: Armenia, Quindío, CO
 date: 2026-11-10
 category: colombia 
-post_description: summary for social media
+post_description: Coffee. It fuels so much of the world (and, increasingly, this journey). We've been privileged to drink some truly great local varieties during our travels so far, and nowhere has that been more true than Colombia. Over the past few weeks, we have traveled through the charming towns and various climates of Eje Cafetero (The Coffee Triangle), a region both at the geographic and cultural heart of the country. In that time we experienced volcanoes over 13K feet, rivers swollen with afternoon rain, charming towns built onto steep hillsides, and, of course, drank plenty of coffee.
 jerico:
   - url: /assets/images/2026-11-10-jerico.jpg
     image_path: /assets/images/2026-11-10-jerico.jpg
