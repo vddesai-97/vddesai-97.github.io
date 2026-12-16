@@ -2,8 +2,8 @@
 layout: post
 title: "Rough Week(s), Pt 2: One Battle After Another"
 author: Clark Hickman
-location: Cali, Valle de Cauca, CO
-date: 2026-11-21
+location: Mocoa, Putumayo, CO
+date: 2026-12-03
 category: colombia 
 tag:
 post_description: summary for social media
