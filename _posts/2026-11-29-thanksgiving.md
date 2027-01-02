@@ -6,8 +6,7 @@ location: Pitalito, Huila, CO
 date: 2026-11-29
 category: colombia 
 tag: favorites
-post_description: summary for social media
-stage: photos
+post_description: Ten years after the Hickman-Kaplan's hosted a Colombian exchange student, we've come full circle. We spent the (American) Thanksgiving holiday with Marimar's parents and were welcomed as long-lost family. We are incredibly grateful to the Ramirezes for opening up their homes, their traditions and rituals, and their kitchen to us. It was an honor to be a part of your finca. Nos vemos pronto. To our next trip to Colombia, whenever that may be. 
 hike:
   - url: /assets/images/2026-11-29-doraheart.jpg
     image_path: /assets/images/2026-11-29-doraheart.jpg
@@ -29,9 +28,9 @@ We'll need to back up a little to understand how we ended up in the middle of th
 
 
 {% include figure.html popup=true image_path="/assets/images/2026-11-29-fincaview.jpg" %}
-<figcaption>A view of the surronding area from the Finca, including the Roble Negros.</figcaption>
+<figcaption>A view of the surronding area from the Finca, including the Robles Negros.</figcaption>
 
-Dorita and Freddy own and run the EcoFinca El Recreo, an ecological hotel and education retreat in a valley above Pitalito. These mountains are home to the endemic <em>Roble Negros</em>, an especially special species in which one tree is able to hold approximately 3-7 times more C02 than the average tree. Insane and beautiful. They often grow in a symbiotic partnership where an older tree often shares its space with a younger companion, and can live hundreds of years. Experiencing the forest with them, we were in awe at the belief and passion and connection that they have with nature and their ancestors; something we aim to bring with us on the rest of our trip through the Andes. 
+Dorita and Freddy own and run the EcoFinca El Recreo, an ecological hotel and education retreat in a valley above Pitalito. These mountains are home to the endemic <em>Robles Negros</em>, an especially special species in which one tree is able to hold approximately 3-7 times more C02 than the average tree. Insane and beautiful. They often grow in a symbiotic partnership where an older tree often shares its space with a younger companion, and can live hundreds of years. Experiencing the forest with them, we were in awe at the belief and passion and connection that they have with nature and their ancestors; something we aim to bring with us on the rest of our trip through the Andes. 
 
 {% include gallery.html id="hike" %}
 <figcaption>A view of the valley in which the EcoFinca is located, mountains which we hiked later that afternoon.</figcaption> 
@@ -39,7 +38,7 @@ Dorita and Freddy own and run the EcoFinca El Recreo, an ecological hotel and ed
 Our meals consisted of vegetarian <em>tipico</em> Colombian food consisting of rice and beans/lentils, sometimes served with <em>patacones</em> or <em>arepas</em>, my attempt at an Indian-Colombian meal for Thanksgiving lunch, and a traditional dish called <em>colada bebida de achira</em> which was absolutely delicious. This dish consists of jelly-like cubes made from <em>achira</em> (a starchy root plant) swimming in a bowl of milk. It tastes lightly sweet and earthy with notes of cinnamon and fresh milk. A truly special and local dish to the region. 
 
 {% include figure.html popup=true image_path="/assets/images/2026-11-29-vegmeal.jpg" %}
-<figcaption>A truly delicious vegetarian meal coooked by their dear friend and local chef in Pitalito that was trained by Hindus in Medellin.</figcaption> 
+<figcaption>A truly delicious vegetarian meal coooked by their dear friend and local chef in Pitalito, who was culinarily trained by Hindus in Medellin.</figcaption> 
 
 One evening we got in the spirit of <em>Navidad</em> and started decorating the Christmas trees in hues of reds and golds, ornaments containing pictures of their very large family, and floral decor as old as me. Dorita is a huge believer in reutilizing and reusing items, despite how pretty new lights and new ornaments are - a temptation as we walked around the central plaza one afternoon. And, just like the Hickmans, we played games most evenings once it fell dark outside. The main competition was <em>Trencito</em>, a domines-like game with a 'Ticket to Ride' flavor (if you haven't played Ticket, you should; another Hickman favorite), where players aim to finish their train lines first. 
 
